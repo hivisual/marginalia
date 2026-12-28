@@ -113,7 +113,7 @@ ${extraStyleLinks}
   <header class="site-header">
     <div class="container">
       <div class="site-header-inner">
-        <a class="site-brand" href="${rootPrefix}">${escapeHtml(config.title)}</a>
+        <a class="site-brand" href="${rootPrefix}">${escapeHtml(config.author)}</a>
 
         <div class="site-nav-group">
           <nav class="site-nav" aria-label="Primary">
