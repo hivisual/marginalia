@@ -6,6 +6,8 @@ source: "@eptwts / AI Synthesis"
 sourceUrl: ""
 excerpt: "Rumusan lengkap 6 pilar prinsip kerja, pola pikir, kurikulum keterampilan inti, sistem fokus, evaluasi berbasis data, dan daya ungkit AI yang universal untuk naik kelas secara bertahap."
 image: "images/six-pillars.jpg"
+imagePosition: "center 80%"
+coverRatio: "16 / 10"
 tags:
   - mindset
   - execution

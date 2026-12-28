@@ -179,6 +179,8 @@ export async function buildSite() {
 
     const category = String(data.category || 'NOTES').toUpperCase();
     const image = await resolveArtworkPath(data.image);
+    const imagePosition = data.imagePosition ? String(data.imagePosition) : 'center';
+    const coverRatio = data.coverRatio ? String(data.coverRatio) : '';
     const tags = Array.isArray(data.tags) ? data.tags.map((t) => String(t).toLowerCase()) : [];
 
     entries.push({
@@ -191,6 +193,8 @@ export async function buildSite() {
       sourceUrl: data.sourceUrl ? String(data.sourceUrl) : '',
       excerpt: String(data.excerpt || plainBody.slice(0, 180) + '…'),
       image,
+      imagePosition,
+      coverRatio,
       tags,
       duration,
       wordCount,

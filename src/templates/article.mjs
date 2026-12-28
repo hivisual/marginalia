@@ -102,8 +102,8 @@ export function renderArticlePage({ config, entry, relatedEntries }) {
           </div>
         </div>
 
-        <figure class="article-cover">
-          <img src="${imgSrc}" alt="${escapeHtml(entry.title)}" decoding="async" />
+        <figure class="article-cover"${entry.coverRatio ? ` style="aspect-ratio: ${escapeHtml(entry.coverRatio)};"` : ''}>
+          <img src="${imgSrc}" alt="${escapeHtml(entry.title)}" decoding="async" style="object-position: ${escapeHtml(entry.imagePosition || 'center')};" />
         </figure>
 
         <div class="article-reader">
