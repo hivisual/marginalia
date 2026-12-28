@@ -1,11 +1,11 @@
 ---
-title: "6 Pilar Prinsip & Aspek Peningkatan Diri dari @eptwts"
+title: "6 Pilar Prinsip @eptwts"
 date: "2026-12-28"
 category: "AI ANSWERS"
 source: "@eptwts / AI Synthesis"
 sourceUrl: ""
 excerpt: "Rumusan lengkap 6 pilar prinsip kerja, pola pikir, kurikulum keterampilan inti, sistem fokus, evaluasi berbasis data, dan daya ungkit AI yang universal untuk naik kelas secara bertahap."
-image: "images/six-pillars.svg"
+image: "images/six-pillars.jpg"
 tags:
   - mindset
   - execution
