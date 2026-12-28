@@ -142,12 +142,12 @@
    ARTICLE HERO ARTWORK
    ============================================ */
 .article-cover {
+  width: 100%;
   margin: 2rem 0 2.5rem;
   border: 1px solid var(--border);
   background: var(--surface);
   overflow: hidden;
   aspect-ratio: 16 / 10;
-  max-height: 620px;
 }
 
 .article-cover img {
@@ -518,9 +518,9 @@
   }
 
   .article-cover {
+    width: 100%;
     margin: 1.5rem 0 1.75rem;
     aspect-ratio: 4 / 3;
-    max-height: 290px;
   }
 
   .article-toc {
