@@ -1,0 +1,17 @@
+{
+  "name": "marginalia",
+  "version": "1.0.0",
+  "description": "MARGINALIA — A personal knowledge vault and curation archive for high-signal articles, essays, and AI answers.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "new": "node scripts/new-entry.mjs",
+    "preview": "node scripts/dev.mjs --no-watch"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.7"
+  }
+}

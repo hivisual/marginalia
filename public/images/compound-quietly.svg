@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#0b0b0b"/>
+  <!-- High-contrast modernist staircase & compounding geometry -->
+  <g fill="#f6f6f4">
+    <rect x="0" y="680" width="800" height="120"/>
+    <rect x="115" y="575" width="685" height="105" fill="#dcdcd8"/>
+    <rect x="230" y="470" width="570" height="105" fill="#f6f6f4"/>
+    <rect x="345" y="365" width="455" height="105" fill="#c8c8c4"/>
+    <rect x="460" y="260" width="340" height="105" fill="#f6f6f4"/>
+    <rect x="575" y="155" width="225" height="105" fill="#b4b4b0"/>
+    <rect x="690" y="50" width="110" height="105" fill="#f6f6f4"/>
+  </g>
+  <!-- Dramatic vertical light bands -->
+  <g fill="#000000" opacity="0.88">
+    <rect x="65" y="0" width="52" height="800"/>
+    <rect x="180" y="0" width="32" height="800"/>
+    <rect x="615" y="0" width="26" height="800"/>
+  </g>
+  <!-- Minimalist solitary architectural frame -->
+  <rect x="240" y="130" width="320" height="440" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="400" cy="285" r="54" fill="#ffffff"/>
+  <path d="M320 470 C320 390 480 390 480 470 Z" fill="#ffffff"/>
+  <rect x="26" y="26" width="748" height="748" fill="none" stroke="#ffffff" stroke-width="3"/>
+</svg>

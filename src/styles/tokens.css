@@ -1,0 +1,22 @@
+:root {
+  /* Strict Monochrome Swiss Palette */
+  --bg: #ffffff;
+  --surface: #f6f6f4;
+  --ink: #000000;
+  --ink-secondary: #1f1f1f;
+  --ink-muted: #595959;
+  --border: #000000;
+  --border-subtle: #dededa;
+
+  /* Typography */
+  --font-sans: 'General Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout */
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 3.8vw, 4rem);
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
