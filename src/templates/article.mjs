@@ -14,25 +14,14 @@ export function renderArticlePage({ config, entry, relatedEntries }) {
     )
     .join('');
 
-  const desktopTocHtml = entry.toc.length
+  const tocAccordionHtml = entry.toc.length
     ? `
-      <div class="sidebar-block sidebar-toc-block">
-        <div class="sidebar-heading">In This Entry</div>
-        <ul class="toc-list" id="article-toc">
-          ${tocItemsHtml}
-        </ul>
-      </div>
-    `
-    : '';
-
-  const mobileTocHtml = entry.toc.length
-    ? `
-      <details class="mobile-toc">
-        <summary class="mobile-toc-summary">
+      <details class="article-toc" id="article-toc-details">
+        <summary class="article-toc-summary">
           <span>In This Entry (${entry.toc.length})</span>
-          <span class="mobile-toc-plus" aria-hidden="true">+</span>
+          <span class="article-toc-plus" aria-hidden="true">+</span>
         </summary>
-        <ul class="toc-list mobile-toc-list">
+        <ul class="toc-list article-toc-list" id="article-toc">
           ${tocItemsHtml}
         </ul>
       </details>
@@ -41,7 +30,7 @@ export function renderArticlePage({ config, entry, relatedEntries }) {
 
   const tagsHtml = entry.tags.length
     ? `
-      <div class="sidebar-block">
+      <div class="meta-footer-block">
         <div class="sidebar-heading">Tags</div>
         <div class="sidebar-tags">
           ${entry.tags
@@ -116,14 +105,17 @@ export function renderArticlePage({ config, entry, relatedEntries }) {
         <img src="${imgSrc}" alt="${escapeHtml(entry.title)}" decoding="async" />
       </figure>
 
-      ${mobileTocHtml}
+      <div class="article-reader">
+        ${tocAccordionHtml}
 
-      <div class="article-layout">
-        <aside class="article-sidebar" aria-label="Article metadata and navigation">
-          ${desktopTocHtml}
+        <div class="article-prose" id="article-prose">
+          ${entry.html}
+        </div>
+
+        <footer class="article-meta-footer" aria-label="Article tags and record">
           ${tagsHtml}
 
-          <div class="sidebar-block">
+          <div class="meta-footer-block">
             <div class="sidebar-heading">Archive Record</div>
             <div class="sidebar-kv">
               <div class="sidebar-kv-row">
@@ -150,11 +142,7 @@ export function renderArticlePage({ config, entry, relatedEntries }) {
               }
             </div>
           </div>
-        </aside>
-
-        <div class="article-prose" id="article-prose">
-          ${entry.html}
-        </div>
+        </footer>
       </div>
 
       <script type="text/plain" id="raw-markdown-source">${entry.rawMarkdown.replace(/<\/script>/gi, '<\\/script>')}</script>

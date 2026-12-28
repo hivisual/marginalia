@@ -10,6 +10,7 @@
 
   /* Typography */
   --font-sans: 'General Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-reading: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   /* Layout */

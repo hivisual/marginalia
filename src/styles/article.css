@@ -132,7 +132,7 @@
    ARTICLE HERO ARTWORK
    ============================================ */
 .article-cover {
-  margin: 2.25rem 0 3.25rem;
+  margin: 2.25rem 0 3rem;
   border: 1px solid var(--border);
   background: var(--surface);
   overflow: hidden;
@@ -151,83 +151,53 @@
 }
 
 /* ============================================
-   MOBILE COLLAPSIBLE TOC (Hidden on Desktop)
+   CENTERED SINGLE-COLUMN READER (Desktop & Mobile)
    ============================================ */
-.mobile-toc {
-  display: none;
+.article-reader {
+  max-width: 72ch;
+  margin: 0 auto;
+  padding-bottom: clamp(3.5rem, 6vw, 5rem);
+}
+
+/* Collapsible "In This Entry" Accordion */
+.article-toc {
   border: 1px solid var(--border);
-  margin-bottom: 1.85rem;
+  margin-bottom: 2.5rem;
   background: var(--bg);
 }
 
-.mobile-toc-summary {
+.article-toc-summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.85rem 1rem;
+  padding: 0.9rem 1.15rem;
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   cursor: pointer;
   list-style: none;
+  user-select: none;
 }
 
-.mobile-toc-summary::-webkit-details-marker {
+.article-toc-summary::-webkit-details-marker {
   display: none;
 }
 
-.mobile-toc-plus {
+.article-toc-plus {
   font-family: var(--font-mono);
   font-size: 1rem;
   line-height: 1;
   transition: transform 0.2s ease;
 }
 
-.mobile-toc[open] .mobile-toc-plus {
+.article-toc[open] .article-toc-plus {
   transform: rotate(45deg);
 }
 
-.mobile-toc-list {
-  padding: 0.25rem 1rem 1rem;
+.article-toc-list {
+  padding: 0.65rem 1.15rem 1.1rem;
   border-top: 1px solid var(--border-subtle);
-}
-
-/* ============================================
-   TWO-COLUMN EDITORIAL READER
-   ============================================ */
-.article-layout {
-  display: grid;
-  grid-template-columns: 270px minmax(0, 1fr);
-  gap: clamp(2.5rem, 6vw, 6rem);
-  align-items: start;
-  padding-bottom: 5rem;
-}
-
-.article-sidebar {
-  position: sticky;
-  top: 2rem;
-}
-
-.sidebar-block {
-  padding-bottom: 1.5rem;
-  margin-bottom: 1.5rem;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.sidebar-block:last-child {
-  border-bottom: none;
-  margin-bottom: 0;
-  padding-bottom: 0;
-}
-
-.sidebar-heading {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--ink);
-  margin-bottom: 0.9rem;
 }
 
 .toc-list {
@@ -239,8 +209,8 @@
 
 .toc-list a {
   display: block;
-  font-size: 0.84rem;
-  line-height: 1.4;
+  font-size: 0.88rem;
+  line-height: 1.45;
   color: var(--ink-muted);
   padding-left: 0.75rem;
   border-left: 2px solid transparent;
@@ -256,66 +226,19 @@
 
 .toc-list .toc-sub {
   padding-left: 1.25rem;
-  font-size: 0.8rem;
-}
-
-.sidebar-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-
-.tag-chip {
-  font-size: 0.72rem;
-  padding: 0.25rem 0.65rem;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-pill);
-  color: var(--ink-secondary);
-}
-
-.tag-chip:hover {
-  border-color: var(--ink);
-  color: var(--ink);
-}
-
-.sidebar-kv {
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
   font-size: 0.84rem;
 }
 
-.sidebar-kv-row {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.sidebar-kv-row span:first-child {
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.sidebar-kv-row span:last-child,
-.sidebar-kv-row a {
-  color: var(--ink-muted);
-  text-align: right;
-}
-
-.sidebar-kv-row a:hover {
-  color: var(--ink);
-  text-decoration: underline;
-}
-
 /* ============================================
-   PROSE TYPOGRAPHY
+   PROSE TYPOGRAPHY (Plus Jakarta Sans)
    ============================================ */
 .article-prose {
-  max-width: 70ch;
-  font-size: 1.06rem;
+  font-family: var(--font-reading);
+  font-size: 1.04rem;
   font-weight: 400;
   line-height: 1.8;
-  color: #1a1a1a;
+  letter-spacing: -0.008em;
+  color: #1c1c1c;
 }
 
 .article-prose > *:first-child {
@@ -327,20 +250,22 @@
 }
 
 .article-prose h2 {
-  font-size: clamp(1.45rem, 2.2vw, 2rem);
-  font-weight: 600;
-  line-height: 1.2;
+  font-family: var(--font-reading);
+  font-size: clamp(1.42rem, 2.2vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.24;
   letter-spacing: -0.022em;
   color: var(--ink);
   margin-top: 2.75rem;
-  margin-bottom: 1rem;
+  margin-bottom: 0.95rem;
   scroll-margin-top: 1.75rem;
 }
 
 .article-prose h3 {
-  font-size: clamp(1.18rem, 1.65vw, 1.48rem);
+  font-family: var(--font-reading);
+  font-size: clamp(1.16rem, 1.6vw, 1.42rem);
   font-weight: 600;
-  line-height: 1.28;
+  line-height: 1.3;
   letter-spacing: -0.018em;
   color: var(--ink);
   margin-top: 2.35rem;
@@ -349,7 +274,8 @@
 }
 
 .article-prose h4 {
-  font-size: 1.05rem;
+  font-family: var(--font-reading);
+  font-size: 1.04rem;
   font-weight: 600;
   color: var(--ink);
   margin-top: 1.7rem;
@@ -390,10 +316,10 @@
   margin: 2rem 0;
   padding: 0.35rem 0 0.35rem 1.45rem;
   border-left: 3px solid var(--ink);
-  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
-  font-weight: 600;
-  line-height: 1.45;
-  letter-spacing: -0.015em;
+  font-size: clamp(1.08rem, 1.5vw, 1.32rem);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.012em;
   color: var(--ink);
 }
 
@@ -403,7 +329,7 @@
 
 .article-prose code {
   font-family: var(--font-mono);
-  font-size: 0.88em;
+  font-size: 0.86em;
   background: var(--surface);
   border: 1px solid var(--border-subtle);
   padding: 0.12rem 0.36rem;
@@ -423,7 +349,7 @@
   border: none;
   padding: 0;
   color: inherit;
-  font-size: 0.86rem;
+  font-size: 0.85rem;
 }
 
 .article-prose a {
@@ -437,6 +363,120 @@
   background: var(--ink);
   color: var(--bg);
   text-decoration: none;
+}
+
+.article-prose img {
+  margin: 2rem auto;
+  border: 1px solid var(--border-subtle);
+}
+
+/* ============================================
+   ARTICLE FOOTER META (Tags + Archive Record Side-by-Side)
+   ============================================ */
+.article-meta-footer {
+  margin-top: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.meta-footer-block {
+  min-width: 0;
+}
+
+.sidebar-heading {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 0.9rem;
+}
+
+.sidebar-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag-chip {
+  font-size: 0.74rem;
+  padding: 0.28rem 0.7rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  color: var(--ink-secondary);
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.tag-chip:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.sidebar-kv {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-size: 0.84rem;
+}
+
+.sidebar-kv-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.sidebar-kv-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.sidebar-kv-row span:first-child {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.sidebar-kv-row span:last-child,
+.sidebar-kv-row a {
+  color: var(--ink-muted);
+  text-align: right;
+  word-break: break-word;
+}
+
+.sidebar-kv-row a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* About Page Layout Compatibility */
+.article-layout {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: start;
+  padding-bottom: 5rem;
+}
+
+.article-sidebar {
+  position: sticky;
+  top: 2rem;
+}
+
+.sidebar-block {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.sidebar-block:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
 }
 
 /* ============================================
@@ -463,7 +503,7 @@
 }
 
 /* ============================================
-   RESPONSIVE ARTICLE VIEW (<= 960px)
+   RESPONSIVE ARTICLE VIEW
    ============================================ */
 @media (max-width: 960px) {
   .article-hero {
@@ -473,7 +513,7 @@
   }
 
   .article-cover {
-    margin: 1.5rem 0 1.5rem;
+    margin: 1.5rem 0 1.75rem;
     max-height: 230px;
   }
 
@@ -481,33 +521,23 @@
     max-height: 230px;
   }
 
-  .mobile-toc {
-    display: block;
+  .article-toc {
+    margin-bottom: 1.85rem;
   }
 
-  .sidebar-toc-block {
-    display: none;
+  .article-prose {
+    font-size: 0.99rem;
+    line-height: 1.75;
   }
 
   .article-layout {
-    display: flex;
-    flex-direction: column;
+    grid-template-columns: 1fr;
     gap: 2.5rem;
     padding-bottom: 3.5rem;
   }
 
-  .article-prose {
-    order: 1;
-    font-size: 1rem;
-    line-height: 1.75;
-  }
-
   .article-sidebar {
-    order: 2;
     position: static;
-    width: 100%;
-    border-top: 1px solid var(--border);
-    padding-top: 1.75rem;
   }
 }
 
@@ -524,6 +554,13 @@
 
   .article-meta-items .meta-pair strong {
     display: inline;
+  }
+
+  .article-meta-footer {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    margin-top: 2.75rem;
+    padding-top: 1.5rem;
   }
 
   .related-section {
