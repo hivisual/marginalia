@@ -6,7 +6,7 @@ source: "@eptwts"
 sourceUrl: ""
 excerpt: "everyone is hyperfocused on building & almost no one is genuinely good at marketing. that gap is exactly why distribution is the #1 skill you can possibly learn right now."
 image: "images/distribution-101-how-to-sell-your-products.jpg"
-coverRatio: "5 / 2"
+coverRatio: "4 / 3"
 imagePosition: "center"
 duration: 30
 tags:

@@ -6,7 +6,7 @@ source: "@eptwts"
 sourceUrl: ""
 excerpt: "most people who want to change their life by diving headfirst into self-improvement books... they get hit with a ton of tasks like fixing their mindset, building better habits, optimizing their morning routine, and while none of that is bad advice, for 9 out of 10 people, it's not the first problem to solve."
 image: "images/turn-your-life-around-in-90-days.jpg"
-coverRatio: "5 / 2"
+coverRatio: "4 / 3"
 imagePosition: "center"
 duration: 5
 tags:

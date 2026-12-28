@@ -6,7 +6,7 @@ source: "@eptwts"
 sourceUrl: ""
 excerpt: "it's the idea of being proactive. by that i mean relentless doing without expecting an immediate success."
 image: "images/this-one-habit-will-10x-your-surface-area-for-success.jpg"
-coverRatio: "5 / 2"
+coverRatio: "4 / 3"
 imagePosition: "center"
 duration: 6
 tags:

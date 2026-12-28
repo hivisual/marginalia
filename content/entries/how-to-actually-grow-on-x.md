@@ -6,7 +6,7 @@ source: "@eptwts"
 sourceUrl: ""
 excerpt: "i'm going to break down the entire system i used to take 10+ of my mentees to 5 figure followers in under a month."
 image: "images/how-to-actually-grow-on-x.jpg"
-coverRatio: "5 / 2"
+coverRatio: "4 / 3"
 imagePosition: "center"
 duration: 6
 tags:

@@ -6,7 +6,7 @@ source: "@eptwts"
 sourceUrl: ""
 excerpt: "in this article i'll cover why you should stop building standalone products & start building ecosystems."
 image: "images/this-one-idea-will-10x-your-revenue.jpg"
-coverRatio: "5 / 2"
+coverRatio: "4 / 3"
 imagePosition: "center"
 duration: 3
 tags:

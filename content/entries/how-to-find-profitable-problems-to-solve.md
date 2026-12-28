@@ -6,7 +6,7 @@ source: "@eptwts"
 sourceUrl: ""
 excerpt: "one of the biggest blockers people seem to face in online business is that they don't know which problems are even worth solving... therefore the key here is to focus on what problems that you have already solved."
 image: "images/how-to-find-profitable-problems-to-solve.jpg"
-coverRatio: "5 / 2"
+coverRatio: "4 / 3"
 imagePosition: "center"
 duration: 4
 tags:
