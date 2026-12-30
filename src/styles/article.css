@@ -376,6 +376,55 @@
   border: 1px solid var(--border-subtle);
 }
 
+/* Editorial Tables */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 2rem 0;
+  border: 1px solid var(--border);
+}
+
+.article-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  text-align: left;
+  min-width: 520px;
+}
+
+.article-prose thead {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.article-prose th {
+  padding: 0.85rem 1rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.article-prose td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+  color: #1c1c1c;
+}
+
+.article-prose tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.article-prose th + th,
+.article-prose td + td {
+  border-left: 1px solid var(--border-subtle);
+}
+
 /* ============================================
    ARTICLE FOOTER META (Tags + Archive Record Side-by-Side)
    ============================================ */

@@ -99,11 +99,16 @@ function renderMarkdownWithToc(markdown) {
     return `<h${depth} id="${id}">${htmlText}</h${depth}>\n`;
   };
 
-  const html = marked.parse(markdown, {
+  const rawHtml = marked.parse(markdown, {
     renderer,
     gfm: true,
     breaks: false,
   });
+
+  // Wrap tables so wide tables scroll cleanly inside mobile viewports
+  const html = rawHtml
+    .replace(/<table(\s|>)/g, '<div class="table-wrap"><table$1')
+    .replace(/<\/table>/g, '</table></div>');
 
   return { html, toc };
 }
