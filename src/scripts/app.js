@@ -1,6 +1,43 @@
 (() => {
   const STORAGE_KEY = 'marginalia_saved_entries_v1';
+  const THEME_KEY = 'marginalia_theme_v1';
   const rootPrefix = document.documentElement.dataset.root || './';
+
+  /* --------------------------------------------
+     Theme Toggle (Light Default / Deep Obsidian Dark)
+     -------------------------------------------- */
+  const themeToggle = document.getElementById('theme-toggle');
+  const themeLabel = document.getElementById('theme-toggle-label');
+
+  function syncThemeUI() {
+    const isDark = document.documentElement.dataset.theme === 'dark';
+    if (themeToggle) {
+      themeToggle.setAttribute('aria-pressed', String(isDark));
+      themeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+    }
+    if (themeLabel) {
+      themeLabel.textContent = isDark ? 'Light' : 'Dark';
+    }
+  }
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const nextIsDark = document.documentElement.dataset.theme !== 'dark';
+      if (nextIsDark) {
+        document.documentElement.dataset.theme = 'dark';
+      } else {
+        delete document.documentElement.dataset.theme;
+      }
+      try {
+        localStorage.setItem(THEME_KEY, nextIsDark ? 'dark' : 'light');
+      } catch {
+        // Ignore storage errors
+      }
+      syncThemeUI();
+    });
+  }
+
+  syncThemeUI();
 
   /* --------------------------------------------
      Mobile Navigation Drawer Toggle

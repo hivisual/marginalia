@@ -1,5 +1,5 @@
 :root {
-  /* Strict Monochrome Swiss Palette */
+  /* Strict Monochrome Swiss Palette (Light Default) */
   --bg: #ffffff;
   --surface: #f6f6f4;
   --ink: #000000;
@@ -7,6 +7,13 @@
   --ink-muted: #595959;
   --border: #000000;
   --border-subtle: #dededa;
+  --prose-ink: #1c1c1c;
+  --prose-strong: #111111;
+  --footer-bg: #000000;
+  --footer-ink: #ffffff;
+  --footer-muted: rgba(255, 255, 255, 0.65);
+  --footer-border: rgba(255, 255, 255, 0.22);
+  --media-filter: grayscale(100%) contrast(1.04);
 
   /* Typography */
   --font-sans: 'General Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif;
@@ -20,4 +27,22 @@
 
   /* Motion */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Deep Obsidian Dark Mode */
+[data-theme='dark'] {
+  --bg: #0d0d0d;
+  --surface: #161616;
+  --ink: #eaeae6;
+  --ink-secondary: #cfcfca;
+  --ink-muted: #92928c;
+  --border: #2e2e2e;
+  --border-subtle: #222222;
+  --prose-ink: #d4d4ce;
+  --prose-strong: #f2f2ee;
+  --footer-bg: #080808;
+  --footer-ink: #eaeae6;
+  --footer-muted: rgba(234, 234, 230, 0.58);
+  --footer-border: #222222;
+  --media-filter: grayscale(100%) contrast(1.05) brightness(0.92);
 }
